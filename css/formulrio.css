@@ -1,0 +1,147 @@
+/* 🔹 General */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #ff86ab;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px; /* Para que el body no quede pegado a la ventana */
+}
+
+/* 🔹 Contenedor del formulario */
+#formulario {
+  max-width: 550px;
+  width: 100%;
+  background: #fff;
+  border-radius: 18px;
+  padding: 50px 40px; /* Más espacio interior */
+  margin: 30px; /* Margen exterior para separarlo de otros elementos */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  animation: fadeSlide 1s ease;
+}
+
+#formulario h1 {
+  text-align: center;
+  color: #f15c77;
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+/* 🔹 Grupos de campos */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+#formulario label {
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+#formulario input,
+#formulario select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #fff5f8;
+}
+
+#formulario input:focus,
+#formulario select:focus {
+  border: 1px solid #ff92a9;
+  box-shadow: 0 0 12px rgba(255, 146, 169, 0.4);
+  transform: scale(1.02);
+}
+
+/* 🔹 Barra de seguridad de contraseña */
+.password-strength {
+  height: 8px;
+  border-radius: 5px;
+  background: #eee;
+  margin-top: 6px;
+  transition: background 0.3s, width 0.3s;
+}
+
+.password-strength.weak {
+  background: #ff92a9;
+  width: 33%;
+}
+.password-strength.medium {
+  background: #ffb84d;
+  width: 66%;
+}
+.password-strength.strong {
+  background: #4dff91;
+  width: 100%;
+}
+
+/* 🔹 Términos */
+.terminos {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  margin: 12px 0;
+}
+
+.terminos input {
+  margin-right: 8px;
+}
+
+.terminos a {
+  color: #ff92a9;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.terminos a:hover {
+  color: #ff4d6d;
+  text-decoration: underline;
+}
+
+/* 🔹 Botón */
+#formulario button {
+  background: linear-gradient(135deg, #ff92a9, #ff4d6d);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-top: 10px;
+  width: 100%;
+}
+
+#formulario button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 18px rgba(255, 77, 109, 0.4);
+}
+
+/* 🔹 Animación */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+#footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  user-select: none;
+}
