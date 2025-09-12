@@ -12,46 +12,6 @@
       <h1>📋 ¡ÚNETE A KUSY!</h1>
       <p>Sé parte de nuestra iniciativa...🌷</p>
       <form id="form" novalidate>
-        <!-- Nombre -->
-        <div class="form-group">
-          <label for="nombre">Nombre:</label>
-          <input
-            type="text"
-            id="nombre"
-            name="name"
-            placeholder="Ingresa tu nombre"
-            required
-            autofocus
-          />
-          <small class="error-message"></small>
-        </div>
-
-        <!-- Apellido -->
-        <div class="form-group">
-          <label for="apellido">Apellido:</label>
-          <input
-            type="text"
-            id="apellido"
-            name="apellido"
-            placeholder="Ingresa tu apellido"
-            required
-          />
-          <small class="error-message"></small>
-        </div>
-
-        <!-- Correo -->
-        <div class="form-group">
-          <label for="correo">Correo electrónico:</label>
-          <input
-            type="email"
-            id="correo"
-            name="correo"
-            placeholder="ejemplo@correo.com"
-            required
-          />
-          <small class="error-message"></small>
-        </div>
-
         <!-- Usuario -->
         <div class="form-group">
           <label for="usuario">Nombre de usuario:</label>
@@ -81,33 +41,14 @@
           <small class="error-message"></small>
         </div>
 
-        <!-- Confirmar contraseña -->
-        <div class="form-group password-wrapper">
-          <label for="confirm-password">Confirmar contraseña:</label>
-          <input
-            type="password"
-            id="confirm-password"
-            name="confirm-password"
-            placeholder="Repite tu contraseña"
-            required
-            minlength="6"
-          />
-          <span class="toggle-password" id="toggleConfirmPassword"
-            >Mostrar</span
-          >
-          <small class="error-message"></small>
-        </div>
-
-        <!-- Edad -->
+        <!-- Correo -->
         <div class="form-group">
-          <label for="edad">Edad:</label>
+          <label for="correo">Correo electrónico:</label>
           <input
-            type="number"
-            id="edad"
-            name="edad"
-            min="1"
-            max="120"
-            placeholder="Tu edad"
+            type="email"
+            id="correo"
+            name="correo"
+            placeholder="ejemplo@correo.com"
             required
           />
           <small class="error-message"></small>
@@ -143,8 +84,6 @@
           <small class="error-message"></small>
         </div>
 
-        <!-- Teléfono -->
-
         <!-- Género -->
         <div class="form-group">
           <label for="genero">Género:</label>
@@ -154,34 +93,6 @@
             <option value="femenino">Femenino</option>
             <option value="otro">Otro</option>
           </select>
-        </div>
-
-        <!-- Fecha de nacimiento -->
-        <div class="form-group">
-          <label for="fecha">Fecha de nacimiento:</label>
-          <input type="date" id="fecha" name="fecha" />
-        </div>
-
-        <!-- Pregunta de seguridad -->
-        <div class="form-group">
-          <label for="pregunta">Pregunta de seguridad:</label>
-          <input
-            type="text"
-            id="pregunta"
-            name="pregunta"
-            placeholder="Ejemplo: Nombre de tu primera mascota"
-          />
-        </div>
-
-        <!-- Comentarios -->
-        <div class="form-group">
-          <label for="comentarios">Comentarios (opcional):</label>
-          <textarea
-            id="comentarios"
-            name="comentarios"
-            rows="3"
-            placeholder="Escribe tus sugerencias o comentarios aquí..."
-          ></textarea>
         </div>
 
         <!-- Términos -->
@@ -196,10 +107,9 @@
         <!-- Botón -->
         <button type="submit">Registrarse</button>
       </form>
-    <footer id="footer">
-  <p>© KUSY - Impactemos con <span style="color: red;">♥</span></p>
-</footer>
-
+      <footer id="footer">
+        <p>© KUSY - Impactemos con <span style="color: red">♥</span></p>
+      </footer>
     </section>
 
     <script src="formulario.js"></script>
