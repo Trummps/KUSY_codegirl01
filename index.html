@@ -41,19 +41,6 @@
           <small class="error-message"></small>
         </div>
 
-        <!-- Correo -->
-        <div class="form-group">
-          <label for="correo">Correo electrónico:</label>
-          <input
-            type="email"
-            id="correo"
-            name="correo"
-            placeholder="ejemplo@correo.com" 
-            required
-          />
-          <small class="error-message"></small>
-        </div>
-
         <!-- País -->
         <div class="form-group">
           <label for="pais">País:</label>
@@ -84,6 +71,8 @@
           <small class="error-message"></small>
         </div>
 
+        <!-- Teléfono -->
+
         <!-- Género -->
         <div class="form-group">
           <label for="genero">Género:</label>
@@ -105,11 +94,20 @@
         </div>
 
         <!-- Botón -->
-        <button type="submit">Registrarse</button>
+        <a href="entrada1.html"><button type="submit">Registrarse</button></a>
       </form>
       <footer id="footer">
         <p>© KUSY - Impactemos con <span style="color: red">♥</span></p>
       </footer>
+      <script>
+        // 🚀 Redirección al enviar formulario
+        document
+          .getElementById("form")
+          .addEventListener("submit", function (e) {
+            e.preventDefault(); // Evita el envío real
+            window.location.href = "entrada1.html"; // Redirige a entrada1.html
+          });
+      </script>
     </section>
 
     <script src="formulario.js"></script>
